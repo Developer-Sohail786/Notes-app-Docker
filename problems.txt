@@ -1,0 +1,3 @@
+1.OAuth configuration(Google)
+2.FIx navbar layout
+3.Easy logout
