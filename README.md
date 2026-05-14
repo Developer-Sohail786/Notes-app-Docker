@@ -1,31 +1,135 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Notes App 🚀
 
-## Getting Started
+A full-stack Notes Application built with **Next.js**, **MongoDB**, and **NextAuth**, fully containerized using **Docker** and **Docker Compose**.
 
-First, run the development server:
+This project helped me understand real-world containerization, Docker networking, environment management, and multi-service application setup.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+# ✨ Features
+
+- User Authentication (NextAuth)
+- Login & Registration
+- Notes CRUD API
+- MongoDB Database
+- Dockerized Next.js App
+- Docker Compose Setup
+- Persistent MongoDB Volume
+- Environment Variable Support
+
+---
+
+# 🛠️ Tech Stack
+
+## Frontend & Backend
+- Next.js
+- TypeScript
+- React Hook Form
+- NextAuth
+
+## Database
+- MongoDB
+- Mongoose
+
+## DevOps
+- Docker
+- Docker Compose
+
+---
+
+# 📦 Docker Architecture
+
+```text
+Browser
+   ↓
+Next.js App (3000)
+   ↓
+MongoDB Container (27017)
+   ↓
+Docker Volume (persistent storage)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+# 📁 Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```text
+project/
+│
+├── app/
+├── lib/
+├── public/
+├── Dockerfile
+├── docker-compose.yml
+├── .env.local
+├── package.json
+└── README.md
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+# ⚙️ Environment Variables
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Create a `.env.local` file:
+
+```env
+MONGODB_URI=mongodb://mongodb:27017/notes
+NEXTAUTH_SECRET=your_secret
+NEXTAUTH_URL=http://localhost:3000
+```
+
+---
+
+# 🐳 Running with Docker
+
+## Build & Start Containers
+
+```bash
+docker compose up --build
+```
+
+---
+
+# 🌐 Application URLs
+
+## Next.js App
+```text
+http://localhost:3000
+```
+
+## MongoDB
+```text
+mongodb://localhost:27017
+```
+
+---
+
+# 📚 What I Learned
+
+- Writing Dockerfiles
+- Managing multiple services with Docker Compose
+- Docker networking
+- Containerized database setup
+- Environment variable handling
+- Debugging production builds
+- Next.js production deployment concepts
+
+---
+
+# 🚀 Future Improvements
+
+- Google OAuth
+- Better UI/UX
+- Markdown Notes
+- Rich Text Editor
+- Image Uploads
+- Deployment to VPS/Cloud
+
+---
+
+# 📌 Author
+
+Built and containerized by Sohail.
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
